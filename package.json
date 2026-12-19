@@ -12,9 +12,9 @@
     "serve": "pnpm dlx serve@14.2.6 dist"
   },
   "dependencies": {
-    "highlight.js": "^11.10.0",
-    "marked": "^18.1.1",
-    "sanitize-html": "^2.18.0"
+    "highlight.js": "^11.13.0",
+    "marked": "^18.4.2",
+    "sanitize-html": "^2.18.2"
   },
   "engines": {
     "node": ">=22"
